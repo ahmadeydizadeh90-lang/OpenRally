@@ -35,7 +35,7 @@ android {
             if (keystorePath && file(keystorePath).exists()) {
                 signingConfig signingConfigs.release
             } else {
-                signingConfig signingConfigs.debug
+                throw new GradleException("Release signing is not configured. Set OPENRALLY_RELEASE_KEYSTORE, OPENRALLY_KEYSTORE_PASSWORD, OPENRALLY_KEY_ALIAS, and OPENRALLY_KEY_PASSWORD. Debug signing is not allowed for store releases.")
             }
         }
     }
