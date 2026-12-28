@@ -4,7 +4,7 @@ android {
     namespace = "com.openrally.app"
     compileSdk = rootProject.ext.compileSdkVersion
     defaultConfig {
-        applicationId "com.openrally.app"
+        applicationId "com.aez.rallycar"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 1
