@@ -1,7 +1,7 @@
 import type { CapacitorConfig } from '@capacitor/cli';
 
 const config: CapacitorConfig = {
-  appId: 'com.openrally.app',
+  appId: 'com.aez.rallycar',
   appName: 'ماشین بازی رالی',
   webDir: 'dist',
   server: {
